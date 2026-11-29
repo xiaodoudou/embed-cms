@@ -1,5 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
+import { reactive } from 'vue'
 import { mount } from '@vue/test-utils'
 import { createVuetify } from 'vuetify'
 import * as components from 'vuetify/components'
@@ -37,8 +38,8 @@ export function mountComponent (component, options = {}) {
 }
 
 export function mountField (component, { model = {}, schema = {}, ...rest } = {}) {
-  // a field is given the look every type of field has in the app (FormService)
-  return mountComponent(component, { ...rest, props: { model, schema: { model: 'value', label: 'Label', density: 'compact', rounded: true, flat: true, 'solo-filled': true, ...schema }, ...(rest.props || {}) } })
+  // a field is given the look every type of field has in the app (FormService), and a reactive model as the form gives it
+  return mountComponent(component, { ...rest, props: { model: reactive(model), schema: { model: 'value', label: 'Label', density: 'compact', rounded: true, flat: true, 'solo-filled': true, ...schema }, ...(rest.props || {}) } })
 }
 
 export { TranslateService }

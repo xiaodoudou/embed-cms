@@ -4,6 +4,16 @@ What changed in each version of Embed CMS, from 3.0.0 on, newest first. The vers
 
 ## [Unreleased]
 
+## [3.2.1] - 2026-11-29
+
+### Changed
+
+- **Dependencies are up to date.** 37 minor and patch updates, among them Express 5.3, the MongoDB driver 7.9, Multer 2.5, ws 8.23, Vue 3.5.46, Vue Router 5.5 and Vuetify 4.3. A CMS that runs on 3.2.0 needs no change.
+
+### Security
+
+- **body-parser, Multer, DOMPurify and fast-uri are on versions with their advisories fixed.** body-parser 2.4.0 and Multer 2.5.0 fix two denial-of-service bugs in request handling (GHSA-27r3-jxmh-p828, GHSA-q7qp-rjg7-q26m). DOMPurify 3.5.0 fixes three sanitizer bypasses, and fast-uri 3.1.9 four URI parsing flaws. `npm audit` reports no known vulnerability in the production dependencies.
+
 ## [3.2.0] - 2026-10-12
 
 ### Added
@@ -244,7 +254,8 @@ The release that turned node-cms into a project that stands on its own: the firs
 - The bugs the component tests found: a new record opens a blank editor again, a refused request is not logged as a server error, record names and labels after the mustache 4 update, a record whose id overlaps the machine id can be changed and removed, and `remove` and `update` throw instead of failing silently.
 - A delete goes to the replication peers right away again, `cms-import` prints no empty progress bars into logs, the xlsx import answers `400` without a file.
 
-[Unreleased]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.0...HEAD
+[Unreleased]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.1...HEAD
+[3.2.1]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.0...v3.2.1
 [3.2.0]: https://github.com/xiaodoudou/embed-cms/compare/v3.1.1...v3.2.0
 [3.1.1]: https://github.com/xiaodoudou/embed-cms/compare/v3.1.0...v3.1.1
 [3.1.0]: https://github.com/xiaodoudou/embed-cms/compare/v3.0.7...v3.1.0

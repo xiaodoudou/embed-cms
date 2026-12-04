@@ -4,6 +4,16 @@ What changed in each version of Embed CMS, from 3.0.0 on, newest first. The vers
 
 ## [Unreleased]
 
+## [3.2.2] - 2026-12-04
+
+### Changed
+
+- **Dependencies are up to date.** 23 updates, among them the MongoDB driver 7.10, Vue 3.5.47, Vue Router 5.6, Vuetify 4.3.6, Tiptap 3.35.1, sharp 0.35.6 and ws 8.23.1, and for the tests jsdom 31. A CMS that runs on 3.2.1 needs no change.
+
+### Security
+
+- **The test and build tools are on versions with their advisories fixed.** undici, cross-spawn, glob, minimatch and serialize-javascript, pulled in by jsdom, mocha, c8 and the Vue test utils. None of them ships with the CMS: `npm audit` already reported no known vulnerability in the production dependencies, and now reports none at all.
+
 ## [3.2.1] - 2026-11-29
 
 ### Changed
@@ -254,7 +264,8 @@ The release that turned node-cms into a project that stands on its own: the firs
 - The bugs the component tests found: a new record opens a blank editor again, a refused request is not logged as a server error, record names and labels after the mustache 4 update, a record whose id overlaps the machine id can be changed and removed, and `remove` and `update` throw instead of failing silently.
 - A delete goes to the replication peers right away again, `cms-import` prints no empty progress bars into logs, the xlsx import answers `400` without a file.
 
-[Unreleased]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.1...HEAD
+[Unreleased]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.2...HEAD
+[3.2.2]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.1...v3.2.2
 [3.2.1]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.0...v3.2.1
 [3.2.0]: https://github.com/xiaodoudou/embed-cms/compare/v3.1.1...v3.2.0
 [3.1.1]: https://github.com/xiaodoudou/embed-cms/compare/v3.1.0...v3.1.1

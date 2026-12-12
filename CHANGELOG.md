@@ -4,6 +4,10 @@ What changed in each version of Embed CMS, from 3.0.0 on, newest first. The vers
 
 ## [Unreleased]
 
+### Changed
+
+- **Dependencies are up to date.** 18 updates, among them helmet 9, Vuetify 4.4, Vue Router 5.7, Tiptap 3.35.2, Vite 8.4.2, ws 8.23.2 and google-auth-library 11.4. helmet 9 needs Node 22 or later, and the CMS already requires Node 24. A CMS that runs on 3.2.2 needs no change.
+
 ## [3.2.2] - 2026-12-04
 
 ### Changed

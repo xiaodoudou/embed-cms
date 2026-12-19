@@ -4,6 +4,12 @@ What changed in each version of Embed CMS, from 3.0.0 on, newest first. The vers
 
 ## [Unreleased]
 
+## [3.2.4] - 2026-12-19
+
+### Changed
+
+- **Dependencies are up to date.** 24 updates, among them excel4node 2, strip-ansi 8, Vue 3.5.48, Vue Router 5.7.6, Vuetify 4.4.1, Tiptap 3.35.3, Vite 8.4.4, the MongoDB driver 7.10.1 and ws 8.23.4. excel4node 2 needs Node 22 or later, and the CMS already requires Node 24. A CMS that runs on 3.2.3 needs no change.
+
 ## [3.2.3] - 2026-12-12
 
 ### Changed
@@ -270,7 +276,8 @@ The release that turned node-cms into a project that stands on its own: the firs
 - The bugs the component tests found: a new record opens a blank editor again, a refused request is not logged as a server error, record names and labels after the mustache 4 update, a record whose id overlaps the machine id can be changed and removed, and `remove` and `update` throw instead of failing silently.
 - A delete goes to the replication peers right away again, `cms-import` prints no empty progress bars into logs, the xlsx import answers `400` without a file.
 
-[Unreleased]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.3...HEAD
+[Unreleased]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.4...HEAD
+[3.2.4]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.3...v3.2.4
 [3.2.3]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.2...v3.2.3
 [3.2.2]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.1...v3.2.2
 [3.2.1]: https://github.com/xiaodoudou/embed-cms/compare/v3.2.0...v3.2.1
